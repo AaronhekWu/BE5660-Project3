@@ -1,0 +1,11 @@
+# Build output
+build/
+*.log
+__pycache__/
+
+# Course files kept out of the public repository
+4. Research Paper Final Rubric.pdf
+Yi.pdf
+Project3_Paper.pdf
+response/
+Response_to_Reviewers.pdf

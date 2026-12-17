@@ -1,0 +1,94 @@
+%% localfirstpage.sty -- written for this course report. NOT an official PNAS file.
+%%
+%% pnas-new.cls v1.47 (2025/11/01, official, from pnas.org) sizes page 1 for the
+%% current PNAS layout: abstract and text in a wide left column (\Firstpage) and a
+%% narrow right column for the significance statement. The matching 2025 style file
+%% and PNAS_Logo.pdf ship only inside the Overleaf template, so the only official
+%% companion used here is pnasresearcharticle.sty v1.3 (2018, from Proj1), which
+%% still places the significance statement in a bottom float. This file
+%%   (1) drops the logo line from the title block when PNAS_Logo.pdf is absent,
+%%   (2) disables the older bottom float, and
+%%   (3) provides \FirstPageEnd, which ends the left column of page 1 at a manual
+%%       split point (like the class's \Parasplit), fills the right column with the
+%%       significance statement and author information, and resumes normal columns.
+%% If the manuscript is moved into the official Overleaf 2025 template, delete the
+%% \usepackage{localfirstpage} line and replace \FirstPageEnd with \Parasplit.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{localfirstpage}[2026/10/26 local page-1 layout for pnas-new v1.47]
+
+% Under XeTeX (Tectonic) the class's helvet sans font has no Unicode version and falls
+% back to serif; use TeX Gyre Heros, the free Helvetica clone, for \sffamily instead.
+\ifxetex
+  \RequirePackage{fontspec}
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,
+    ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=MatchLowercase]
+\fi
+
+\IfFileExists{PNAS_Logo.pdf}{}{%
+\renewcommand{\@maketitle}{%
+  {\raggedright\baselineskip=20pt\titlefont \@title\par}%
+  \vskip10pt
+  {\raggedright \@author\par}%
+  \vskip8pt
+  {\raggedright \datesfont \@ifundefined{@dates}{}{\@dates}\par}%
+  \vskip12pt
+  \vskip\pnas@vertadjust}}
+
+% Publication-style presentation without submission line numbers or fake issue data.
+\fancypagestyle{paperstyle}{%
+  \fancyhf{}%
+  \fancyfoot[L]{\footerfont Wu | Functional network organization}%
+  \fancyfoot[R]{\footerfont\thepage\ of \pageref*{LastPage}}%
+  \renewcommand{\headrulewidth}{0pt}}
+\fancypagestyle{firststyle}{%
+  \fancyhf{}%
+  \fancyfoot[L]{\footerfont Revised research report | December 16, 2026}%
+  \fancyfoot[R]{\footerfont\thepage\ of \pageref*{LastPage}}%
+  \renewcommand{\headrulewidth}{0pt}}
+\AtBeginDocument{\additionalelement{}\pagestyle{paperstyle}\raggedbottom}
+\titlespacing*{\section}{0pt}{10pt}{5pt}
+\titlespacing*{\subsection}{0pt}{7pt}{6pt}
+% Set the paragraph width explicitly instead of protruding a 1.35-column box.
+\renewcommand{\abscontent}{\begingroup
+  \setlength{\hsize}{0.66\textwidth}\setlength{\linewidth}{0.66\textwidth}%
+  \vskip3pt\noindent{\absfont\theabstract\par}\vskip10pt
+  \noindent{\keywordsfont\@ifundefined{@keywords}{}{\@keywords}\par}\vskip12pt
+\endgroup}
+% The class and lastpage package both define this label; keep the latter.
+\patchcmd{\endthebibliography}{\label{LastPage}}{}{}{}
+
+\newlength{\pnas@sidewidth}
+\setlength{\pnas@sidewidth}{0.3\textwidth}
+\mdfdefinestyle{pnassidebar}{linewidth=0pt,backgroundcolor=pnasblueback,
+  innertopmargin=7pt,innerbottommargin=8pt,innerleftmargin=8pt,innerrightmargin=8pt,
+  leftmargin=10pt,rightmargin=0pt,skipabove=0pt,skipbelow=0pt}
+
+\newcommand{\FirstPageEnd}{%
+  \par%
+  \vfill\eject
+  \setlength{\columnwidth}{\pnas@sidewidth}%
+  \setlength{\linewidth}{\pnas@sidewidth}\setlength{\hsize}{\pnas@sidewidth}%
+  \noindent\begin{minipage}[t]{\pnas@sidewidth}%
+    \@ifundefined{@significancestatement}{}{%
+    \begin{mdframed}[style=pnassidebar]%
+      {\sffamily\bfseries\fontsize{9}{11}\selectfont\color{pnasbluetext}Significance Statement\par}%
+      \vskip5pt
+      \sffamily\@significancestatement\par
+    \end{mdframed}}%
+  \end{minipage}\par
+  \vfill
+  \noindent\begin{minipage}[b]{\pnas@sidewidth}%
+    \leftskip=10pt\raggedright\sffamily\fontsize{6}{8}\selectfont
+    Author affiliations: \AB@affillist\par
+    \vskip3pt{\color{black50}\hrule width 72pt height 0.25pt}\vskip3pt
+    \@ifundefined{@authorcontributions}{}{\@authorcontributions\par\vskip2pt}%
+    \@ifundefined{@authordeclaration}{}{\@authordeclaration\par\vskip2pt}%
+    \@ifundefined{@correspondingauthor}{}{\@correspondingauthor\par}%
+  \end{minipage}\par
+  \newpage% not \clearpage, which would push pending figures onto a page of their own
+  \normalcolwidth}
+% Mid-paragraph split: the first part's last line is set flush and the rest continues
+% unindented on page 2, i.e. word \FirstPageEnd\noindent word.
+
+\endinput
+

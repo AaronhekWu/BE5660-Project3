@@ -1,0 +1,1964 @@
+{
+  "spatialBudgets": [
+    10,
+    50,
+    100,
+    250,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000
+  ],
+  "degreeBudgets": [
+    10,
+    50,
+    100,
+    250,
+    500
+  ],
+  "edges": 18556,
+  "chains": [
+    {
+      "seed": 1729,
+      "degree": [
+        {
+          "budget": 10,
+          "overlap": 2140,
+          "retained": 3299,
+          "accepted": 129849
+        },
+        {
+          "budget": 50,
+          "overlap": 2065,
+          "retained": 3284,
+          "accepted": 650689
+        },
+        {
+          "budget": 100,
+          "overlap": 2077,
+          "retained": 3283,
+          "accepted": 1301089
+        },
+        {
+          "budget": 250,
+          "overlap": 2088,
+          "retained": 3202,
+          "accepted": 3252502
+        },
+        {
+          "budget": 500,
+          "overlap": 2106,
+          "retained": 3289,
+          "accepted": 6504781
+        }
+      ],
+      "degreeAndGeometry": [
+        {
+          "budget": 10,
+          "overlap": 6543,
+          "retained": 13868,
+          "accepted": 3131
+        },
+        {
+          "budget": 50,
+          "overlap": 4649,
+          "retained": 7330,
+          "accepted": 16249
+        },
+        {
+          "budget": 100,
+          "overlap": 4117,
+          "retained": 5637,
+          "accepted": 33010
+        },
+        {
+          "budget": 250,
+          "overlap": 3729,
+          "retained": 4783,
+          "accepted": 83213
+        },
+        {
+          "budget": 500,
+          "overlap": 3627,
+          "retained": 4602,
+          "accepted": 166770
+        },
+        {
+          "budget": 1000,
+          "overlap": 3559,
+          "retained": 4564,
+          "accepted": 333575
+        },
+        {
+          "budget": 2000,
+          "overlap": 3531,
+          "retained": 4542,
+          "accepted": 670263
+        },
+        {
+          "budget": 3000,
+          "overlap": 3545,
+          "retained": 4482,
+          "accepted": 1007726
+        },
+        {
+          "budget": 4000,
+          "overlap": 3528,
+          "retained": 4584,
+          "accepted": 1344172
+        },
+        {
+          "budget": 5000,
+          "overlap": 3666,
+          "retained": 4561,
+          "accepted": 1680214
+        }
+      ]
+    },
+    {
+      "seed": 9648,
+      "degree": [
+        {
+          "budget": 10,
+          "overlap": 2054,
+          "retained": 3189,
+          "accepted": 129948
+        },
+        {
+          "budget": 50,
+          "overlap": 2091,
+          "retained": 3222,
+          "accepted": 650144
+        },
+        {
+          "budget": 100,
+          "overlap": 2125,
+          "retained": 3206,
+          "accepted": 1300547
+        },
+        {
+          "budget": 250,
+          "overlap": 2042,
+          "retained": 3246,
+          "accepted": 3251569
+        },
+        {
+          "budget": 500,
+          "overlap": 2125,
+          "retained": 3275,
+          "accepted": 6502662
+        }
+      ],
+      "degreeAndGeometry": [
+        {
+          "budget": 10,
+          "overlap": 6560,
+          "retained": 13739,
+          "accepted": 3198
+        },
+        {
+          "budget": 50,
+          "overlap": 4624,
+          "retained": 7260,
+          "accepted": 16203
+        },
+        {
+          "budget": 100,
+          "overlap": 4046,
+          "retained": 5581,
+          "accepted": 32727
+        },
+        {
+          "budget": 250,
+          "overlap": 3752,
+          "retained": 4742,
+          "accepted": 83054
+        },
+        {
+          "budget": 500,
+          "overlap": 3617,
+          "retained": 4625,
+          "accepted": 166671
+        },
+        {
+          "budget": 1000,
+          "overlap": 3550,
+          "retained": 4592,
+          "accepted": 334747
+        },
+        {
+          "budget": 2000,
+          "overlap": 3618,
+          "retained": 4534,
+          "accepted": 669561
+        },
+        {
+          "budget": 3000,
+          "overlap": 3593,
+          "retained": 4548,
+          "accepted": 1005158
+        },
+        {
+          "budget": 4000,
+          "overlap": 3568,
+          "retained": 4545,
+          "accepted": 1340892
+        },
+        {
+          "budget": 5000,
+          "overlap": 3537,
+          "retained": 4530,
+          "accepted": 1677640
+        }
+      ]
+    },
+    {
+      "seed": 17567,
+      "degree": [
+        {
+          "budget": 10,
+          "overlap": 2102,
+          "retained": 3205,
+          "accepted": 129996
+        },
+        {
+          "budget": 50,
+          "overlap": 2113,
+          "retained": 3260,
+          "accepted": 650175
+        },
+        {
+          "budget": 100,
+          "overlap": 2084,
+          "retained": 3244,
+          "accepted": 1299891
+        },
+        {
+          "budget": 250,
+          "overlap": 2078,
+          "retained": 3218,
+          "accepted": 3249283
+        },
+        {
+          "budget": 500,
+          "overlap": 2037,
+          "retained": 3245,
+          "accepted": 6500886
+        }
+      ],
+      "degreeAndGeometry": [
+        {
+          "budget": 10,
+          "overlap": 6555,
+          "retained": 13736,
+          "accepted": 3173
+        },
+        {
+          "budget": 50,
+          "overlap": 4705,
+          "retained": 7223,
+          "accepted": 16510
+        },
+        {
+          "budget": 100,
+          "overlap": 4090,
+          "retained": 5500,
+          "accepted": 33183
+        },
+        {
+          "budget": 250,
+          "overlap": 3720,
+          "retained": 4767,
+          "accepted": 83542
+        },
+        {
+          "budget": 500,
+          "overlap": 3550,
+          "retained": 4690,
+          "accepted": 167367
+        },
+        {
+          "budget": 1000,
+          "overlap": 3559,
+          "retained": 4556,
+          "accepted": 335123
+        },
+        {
+          "budget": 2000,
+          "overlap": 3584,
+          "retained": 4496,
+          "accepted": 669720
+        },
+        {
+          "budget": 3000,
+          "overlap": 3589,
+          "retained": 4545,
+          "accepted": 1006729
+        },
+        {
+          "budget": 4000,
+          "overlap": 3564,
+          "retained": 4612,
+          "accepted": 1342247
+        },
+        {
+          "budget": 5000,
+          "overlap": 3542,
+          "retained": 4495,
+          "accepted": 1676561
+        }
+      ]
+    },
+    {
+      "seed": 25486,
+      "degree": [
+        {
+          "budget": 10,
+          "overlap": 2107,
+          "retained": 3178,
+          "accepted": 130103
+        },
+        {
+          "budget": 50,
+          "overlap": 2140,
+          "retained": 3274,
+          "accepted": 650099
+        },
+        {
+          "budget": 100,
+          "overlap": 2097,
+          "retained": 3242,
+          "accepted": 1300748
+        },
+        {
+          "budget": 250,
+          "overlap": 2100,
+          "retained": 3199,
+          "accepted": 3251508
+        },
+        {
+          "budget": 500,
+          "overlap": 2085,
+          "retained": 3207,
+          "accepted": 6502973
+        }
+      ],
+      "degreeAndGeometry": [
+        {
+          "budget": 10,
+          "overlap": 6562,
+          "retained": 13828,
+          "accepted": 3072
+        },
+        {
+          "budget": 50,
+          "overlap": 4618,
+          "retained": 7277,
+          "accepted": 16036
+        },
+        {
+          "budget": 100,
+          "overlap": 4067,
+          "retained": 5589,
+          "accepted": 33005
+        },
+        {
+          "budget": 250,
+          "overlap": 3707,
+          "retained": 4684,
+          "accepted": 83270
+        },
+        {
+          "budget": 500,
+          "overlap": 3645,
+          "retained": 4606,
+          "accepted": 167318
+        },
+        {
+          "budget": 1000,
+          "overlap": 3634,
+          "retained": 4609,
+          "accepted": 335184
+        },
+        {
+          "budget": 2000,
+          "overlap": 3538,
+          "retained": 4528,
+          "accepted": 670802
+        },
+        {
+          "budget": 3000,
+          "overlap": 3563,
+          "retained": 4570,
+          "accepted": 1006434
+        },
+        {
+          "budget": 4000,
+          "overlap": 3528,
+          "retained": 4580,
+          "accepted": 1343089
+        },
+        {
+          "budget": 5000,
+          "overlap": 3578,
+          "retained": 4575,
+          "accepted": 1679723
+        }
+      ]
+    },
+    {
+      "seed": 33405,
+      "degree": [
+        {
+          "budget": 10,
+          "overlap": 2060,
+          "retained": 3250,
+          "accepted": 129958
+        },
+        {
+          "budget": 50,
+          "overlap": 2146,
+          "retained": 3203,
+          "accepted": 650611
+        },
+        {
+          "budget": 100,
+          "overlap": 2075,
+          "retained": 3178,
+          "accepted": 1300611
+        },
+        {
+          "budget": 250,
+          "overlap": 2095,
+          "retained": 3220,
+          "accepted": 3251443
+        },
+        {
+          "budget": 500,
+          "overlap": 2094,
+          "retained": 3155,
+          "accepted": 6501828
+        }
+      ],
+      "degreeAndGeometry": [
+        {
+          "budget": 10,
+          "overlap": 6549,
+          "retained": 13832,
+          "accepted": 3162
+        },
+        {
+          "budget": 50,
+          "overlap": 4588,
+          "retained": 7168,
+          "accepted": 16334
+        },
+        {
+          "budget": 100,
+          "overlap": 4118,
+          "retained": 5620,
+          "accepted": 33064
+        },
+        {
+          "budget": 250,
+          "overlap": 3728,
+          "retained": 4790,
+          "accepted": 83575
+        },
+        {
+          "budget": 500,
+          "overlap": 3589,
+          "retained": 4704,
+          "accepted": 166989
+        },
+        {
+          "budget": 1000,
+          "overlap": 3578,
+          "retained": 4556,
+          "accepted": 334732
+        },
+        {
+          "budget": 2000,
+          "overlap": 3518,
+          "retained": 4564,
+          "accepted": 669523
+        },
+        {
+          "budget": 3000,
+          "overlap": 3535,
+          "retained": 4554,
+          "accepted": 1005529
+        },
+        {
+          "budget": 4000,
+          "overlap": 3591,
+          "retained": 4577,
+          "accepted": 1342133
+        },
+        {
+          "budget": 5000,
+          "overlap": 3516,
+          "retained": 4504,
+          "accepted": 1679030
+        }
+      ]
+    },
+    {
+      "seed": 41324,
+      "degree": [
+        {
+          "budget": 10,
+          "overlap": 2069,
+          "retained": 3153,
+          "accepted": 130116
+        },
+        {
+          "budget": 50,
+          "overlap": 2056,
+          "retained": 3184,
+          "accepted": 649761
+        },
+        {
+          "budget": 100,
+          "overlap": 2061,
+          "retained": 3243,
+          "accepted": 1300801
+        },
+        {
+          "budget": 250,
+          "overlap": 2013,
+          "retained": 3183,
+          "accepted": 3251829
+        },
+        {
+          "budget": 500,
+          "overlap": 2058,
+          "retained": 3227,
+          "accepted": 6503646
+        }
+      ],
+      "degreeAndGeometry": [
+        {
+          "budget": 10,
+          "overlap": 6595,
+          "retained": 13867,
+          "accepted": 3096
+        },
+        {
+          "budget": 50,
+          "overlap": 4731,
+          "retained": 7299,
+          "accepted": 16096
+        },
+        {
+          "budget": 100,
+          "overlap": 4085,
+          "retained": 5574,
+          "accepted": 32995
+        },
+        {
+          "budget": 250,
+          "overlap": 3723,
+          "retained": 4828,
+          "accepted": 83171
+        },
+        {
+          "budget": 500,
+          "overlap": 3602,
+          "retained": 4665,
+          "accepted": 166855
+        },
+        {
+          "budget": 1000,
+          "overlap": 3493,
+          "retained": 4496,
+          "accepted": 334490
+        },
+        {
+          "budget": 2000,
+          "overlap": 3508,
+          "retained": 4516,
+          "accepted": 670665
+        },
+        {
+          "budget": 3000,
+          "overlap": 3510,
+          "retained": 4516,
+          "accepted": 1006955
+        },
+        {
+          "budget": 4000,
+          "overlap": 3527,
+          "retained": 4489,
+          "accepted": 1342057
+        },
+        {
+          "budget": 5000,
+          "overlap": 3582,
+          "retained": 4577,
+          "accepted": 1679245
+        }
+      ]
+    },
+    {
+      "seed": 49243,
+      "degree": [
+        {
+          "budget": 10,
+          "overlap": 2036,
+          "retained": 3192,
+          "accepted": 130043
+        },
+        {
+          "budget": 50,
+          "overlap": 2064,
+          "retained": 3156,
+          "accepted": 650552
+        },
+        {
+          "budget": 100,
+          "overlap": 2080,
+          "retained": 3229,
+          "accepted": 1300594
+        },
+        {
+          "budget": 250,
+          "overlap": 2119,
+          "retained": 3215,
+          "accepted": 3250674
+        },
+        {
+          "budget": 500,
+          "overlap": 2095,
+          "retained": 3222,
+          "accepted": 6501368
+        }
+      ],
+      "degreeAndGeometry": [
+        {
+          "budget": 10,
+          "overlap": 6593,
+          "retained": 13770,
+          "accepted": 3187
+        },
+        {
+          "budget": 50,
+          "overlap": 4637,
+          "retained": 7251,
+          "accepted": 16312
+        },
+        {
+          "budget": 100,
+          "overlap": 3991,
+          "retained": 5438,
+          "accepted": 32922
+        },
+        {
+          "budget": 250,
+          "overlap": 3704,
+          "retained": 4801,
+          "accepted": 83323
+        },
+        {
+          "budget": 500,
+          "overlap": 3629,
+          "retained": 4620,
+          "accepted": 167895
+        },
+        {
+          "budget": 1000,
+          "overlap": 3522,
+          "retained": 4549,
+          "accepted": 336004
+        },
+        {
+          "budget": 2000,
+          "overlap": 3581,
+          "retained": 4468,
+          "accepted": 671161
+        },
+        {
+          "budget": 3000,
+          "overlap": 3566,
+          "retained": 4552,
+          "accepted": 1007478
+        },
+        {
+          "budget": 4000,
+          "overlap": 3525,
+          "retained": 4559,
+          "accepted": 1344187
+        },
+        {
+          "budget": 5000,
+          "overlap": 3600,
+          "retained": 4608,
+          "accepted": 1680767
+        }
+      ]
+    },
+    {
+      "seed": 57162,
+      "degree": [
+        {
+          "budget": 10,
+          "overlap": 2120,
+          "retained": 3282,
+          "accepted": 129778
+        },
+        {
+          "budget": 50,
+          "overlap": 2064,
+          "retained": 3163,
+          "accepted": 650243
+        },
+        {
+          "budget": 100,
+          "overlap": 2164,
+          "retained": 3223,
+          "accepted": 1301335
+        },
+        {
+          "budget": 250,
+          "overlap": 2084,
+          "retained": 3245,
+          "accepted": 3252541
+        },
+        {
+          "budget": 500,
+          "overlap": 2103,
+          "retained": 3283,
+          "accepted": 6504215
+        }
+      ],
+      "degreeAndGeometry": [
+        {
+          "budget": 10,
+          "overlap": 6644,
+          "retained": 13859,
+          "accepted": 3118
+        },
+        {
+          "budget": 50,
+          "overlap": 4688,
+          "retained": 7340,
+          "accepted": 15993
+        },
+        {
+          "budget": 100,
+          "overlap": 4038,
+          "retained": 5570,
+          "accepted": 32756
+        },
+        {
+          "budget": 250,
+          "overlap": 3707,
+          "retained": 4835,
+          "accepted": 82825
+        },
+        {
+          "budget": 500,
+          "overlap": 3594,
+          "retained": 4646,
+          "accepted": 165991
+        },
+        {
+          "budget": 1000,
+          "overlap": 3604,
+          "retained": 4607,
+          "accepted": 334082
+        },
+        {
+          "budget": 2000,
+          "overlap": 3495,
+          "retained": 4489,
+          "accepted": 671266
+        },
+        {
+          "budget": 3000,
+          "overlap": 3510,
+          "retained": 4527,
+          "accepted": 1008407
+        },
+        {
+          "budget": 4000,
+          "overlap": 3561,
+          "retained": 4526,
+          "accepted": 1343775
+        },
+        {
+          "budget": 5000,
+          "overlap": 3514,
+          "retained": 4546,
+          "accepted": 1679882
+        }
+      ]
+    },
+    {
+      "seed": 65081,
+      "degree": [
+        {
+          "budget": 10,
+          "overlap": 2147,
+          "retained": 3275,
+          "accepted": 130085
+        },
+        {
+          "budget": 50,
+          "overlap": 2023,
+          "retained": 3259,
+          "accepted": 650246
+        },
+        {
+          "budget": 100,
+          "overlap": 2078,
+          "retained": 3184,
+          "accepted": 1300285
+        },
+        {
+          "budget": 250,
+          "overlap": 2130,
+          "retained": 3236,
+          "accepted": 3251312
+        },
+        {
+          "budget": 500,
+          "overlap": 2108,
+          "retained": 3204,
+          "accepted": 6502818
+        }
+      ],
+      "degreeAndGeometry": [
+        {
+          "budget": 10,
+          "overlap": 6643,
+          "retained": 13941,
+          "accepted": 3002
+        },
+        {
+          "budget": 50,
+          "overlap": 4695,
+          "retained": 7329,
+          "accepted": 15863
+        },
+        {
+          "budget": 100,
+          "overlap": 4126,
+          "retained": 5549,
+          "accepted": 32641
+        },
+        {
+          "budget": 250,
+          "overlap": 3693,
+          "retained": 4678,
+          "accepted": 83003
+        },
+        {
+          "budget": 500,
+          "overlap": 3644,
+          "retained": 4528,
+          "accepted": 166955
+        },
+        {
+          "budget": 1000,
+          "overlap": 3534,
+          "retained": 4514,
+          "accepted": 334539
+        },
+        {
+          "budget": 2000,
+          "overlap": 3592,
+          "retained": 4580,
+          "accepted": 670147
+        },
+        {
+          "budget": 3000,
+          "overlap": 3539,
+          "retained": 4591,
+          "accepted": 1007702
+        },
+        {
+          "budget": 4000,
+          "overlap": 3552,
+          "retained": 4591,
+          "accepted": 1343558
+        },
+        {
+          "budget": 5000,
+          "overlap": 3589,
+          "retained": 4608,
+          "accepted": 1680997
+        }
+      ]
+    },
+    {
+      "seed": 73000,
+      "degree": [
+        {
+          "budget": 10,
+          "overlap": 2053,
+          "retained": 3190,
+          "accepted": 130125
+        },
+        {
+          "budget": 50,
+          "overlap": 2116,
+          "retained": 3189,
+          "accepted": 651070
+        },
+        {
+          "budget": 100,
+          "overlap": 2089,
+          "retained": 3210,
+          "accepted": 1300897
+        },
+        {
+          "budget": 250,
+          "overlap": 1991,
+          "retained": 3113,
+          "accepted": 3251213
+        },
+        {
+          "budget": 500,
+          "overlap": 2128,
+          "retained": 3234,
+          "accepted": 6503564
+        }
+      ],
+      "degreeAndGeometry": [
+        {
+          "budget": 10,
+          "overlap": 6566,
+          "retained": 13779,
+          "accepted": 3136
+        },
+        {
+          "budget": 50,
+          "overlap": 4616,
+          "retained": 7147,
+          "accepted": 16345
+        },
+        {
+          "budget": 100,
+          "overlap": 4157,
+          "retained": 5527,
+          "accepted": 33094
+        },
+        {
+          "budget": 250,
+          "overlap": 3605,
+          "retained": 4633,
+          "accepted": 83668
+        },
+        {
+          "budget": 500,
+          "overlap": 3612,
+          "retained": 4648,
+          "accepted": 166475
+        },
+        {
+          "budget": 1000,
+          "overlap": 3554,
+          "retained": 4608,
+          "accepted": 334304
+        },
+        {
+          "budget": 2000,
+          "overlap": 3580,
+          "retained": 4558,
+          "accepted": 669174
+        },
+        {
+          "budget": 3000,
+          "overlap": 3554,
+          "retained": 4480,
+          "accepted": 1005743
+        },
+        {
+          "budget": 4000,
+          "overlap": 3482,
+          "retained": 4520,
+          "accepted": 1340738
+        },
+        {
+          "budget": 5000,
+          "overlap": 3577,
+          "retained": 4561,
+          "accepted": 1676935
+        }
+      ]
+    },
+    {
+      "seed": 80919,
+      "degree": [
+        {
+          "budget": 10,
+          "overlap": 2030,
+          "retained": 3192,
+          "accepted": 129587
+        },
+        {
+          "budget": 50,
+          "overlap": 2093,
+          "retained": 3222,
+          "accepted": 649048
+        },
+        {
+          "budget": 100,
+          "overlap": 2120,
+          "retained": 3272,
+          "accepted": 1299321
+        },
+        {
+          "budget": 250,
+          "overlap": 2092,
+          "retained": 3298,
+          "accepted": 3250594
+        },
+        {
+          "budget": 500,
+          "overlap": 2052,
+          "retained": 3173,
+          "accepted": 6503220
+        }
+      ],
+      "degreeAndGeometry": [
+        {
+          "budget": 10,
+          "overlap": 6546,
+          "retained": 13837,
+          "accepted": 3125
+        },
+        {
+          "budget": 50,
+          "overlap": 4668,
+          "retained": 7296,
+          "accepted": 16125
+        },
+        {
+          "budget": 100,
+          "overlap": 4030,
+          "retained": 5564,
+          "accepted": 32870
+        },
+        {
+          "budget": 250,
+          "overlap": 3742,
+          "retained": 4684,
+          "accepted": 83826
+        },
+        {
+          "budget": 500,
+          "overlap": 3584,
+          "retained": 4577,
+          "accepted": 167845
+        },
+        {
+          "budget": 1000,
+          "overlap": 3569,
+          "retained": 4585,
+          "accepted": 334868
+        },
+        {
+          "budget": 2000,
+          "overlap": 3583,
+          "retained": 4603,
+          "accepted": 669842
+        },
+        {
+          "budget": 3000,
+          "overlap": 3512,
+          "retained": 4565,
+          "accepted": 1006388
+        },
+        {
+          "budget": 4000,
+          "overlap": 3585,
+          "retained": 4575,
+          "accepted": 1342650
+        },
+        {
+          "budget": 5000,
+          "overlap": 3570,
+          "retained": 4604,
+          "accepted": 1678337
+        }
+      ]
+    },
+    {
+      "seed": 88838,
+      "degree": [
+        {
+          "budget": 10,
+          "overlap": 2085,
+          "retained": 3289,
+          "accepted": 129806
+        },
+        {
+          "budget": 50,
+          "overlap": 2045,
+          "retained": 3202,
+          "accepted": 651066
+        },
+        {
+          "budget": 100,
+          "overlap": 2128,
+          "retained": 3165,
+          "accepted": 1301329
+        },
+        {
+          "budget": 250,
+          "overlap": 2091,
+          "retained": 3270,
+          "accepted": 3252814
+        },
+        {
+          "budget": 500,
+          "overlap": 2065,
+          "retained": 3221,
+          "accepted": 6504954
+        }
+      ],
+      "degreeAndGeometry": [
+        {
+          "budget": 10,
+          "overlap": 6694,
+          "retained": 13838,
+          "accepted": 3107
+        },
+        {
+          "budget": 50,
+          "overlap": 4595,
+          "retained": 7239,
+          "accepted": 16332
+        },
+        {
+          "budget": 100,
+          "overlap": 4056,
+          "retained": 5445,
+          "accepted": 33073
+        },
+        {
+          "budget": 250,
+          "overlap": 3741,
+          "retained": 4813,
+          "accepted": 83600
+        },
+        {
+          "budget": 500,
+          "overlap": 3659,
+          "retained": 4597,
+          "accepted": 167841
+        },
+        {
+          "budget": 1000,
+          "overlap": 3614,
+          "retained": 4552,
+          "accepted": 335169
+        },
+        {
+          "budget": 2000,
+          "overlap": 3614,
+          "retained": 4562,
+          "accepted": 671102
+        },
+        {
+          "budget": 3000,
+          "overlap": 3558,
+          "retained": 4638,
+          "accepted": 1007138
+        },
+        {
+          "budget": 4000,
+          "overlap": 3549,
+          "retained": 4618,
+          "accepted": 1344026
+        },
+        {
+          "budget": 5000,
+          "overlap": 3570,
+          "retained": 4490,
+          "accepted": 1679589
+        }
+      ]
+    },
+    {
+      "seed": 96757,
+      "degree": [
+        {
+          "budget": 10,
+          "overlap": 2069,
+          "retained": 3244,
+          "accepted": 129926
+        },
+        {
+          "budget": 50,
+          "overlap": 2127,
+          "retained": 3159,
+          "accepted": 650259
+        },
+        {
+          "budget": 100,
+          "overlap": 2080,
+          "retained": 3198,
+          "accepted": 1300451
+        },
+        {
+          "budget": 250,
+          "overlap": 2082,
+          "retained": 3237,
+          "accepted": 3252132
+        },
+        {
+          "budget": 500,
+          "overlap": 2145,
+          "retained": 3146,
+          "accepted": 6504139
+        }
+      ],
+      "degreeAndGeometry": [
+        {
+          "budget": 10,
+          "overlap": 6577,
+          "retained": 13934,
+          "accepted": 3082
+        },
+        {
+          "budget": 50,
+          "overlap": 4679,
+          "retained": 7353,
+          "accepted": 16015
+        },
+        {
+          "budget": 100,
+          "overlap": 4037,
+          "retained": 5504,
+          "accepted": 32818
+        },
+        {
+          "budget": 250,
+          "overlap": 3705,
+          "retained": 4785,
+          "accepted": 83102
+        },
+        {
+          "budget": 500,
+          "overlap": 3544,
+          "retained": 4601,
+          "accepted": 167471
+        },
+        {
+          "budget": 1000,
+          "overlap": 3591,
+          "retained": 4584,
+          "accepted": 336664
+        },
+        {
+          "budget": 2000,
+          "overlap": 3520,
+          "retained": 4554,
+          "accepted": 673280
+        },
+        {
+          "budget": 3000,
+          "overlap": 3507,
+          "retained": 4530,
+          "accepted": 1010003
+        },
+        {
+          "budget": 4000,
+          "overlap": 3540,
+          "retained": 4556,
+          "accepted": 1346716
+        },
+        {
+          "budget": 5000,
+          "overlap": 3542,
+          "retained": 4550,
+          "accepted": 1682245
+        }
+      ]
+    },
+    {
+      "seed": 104676,
+      "degree": [
+        {
+          "budget": 10,
+          "overlap": 2063,
+          "retained": 3223,
+          "accepted": 129987
+        },
+        {
+          "budget": 50,
+          "overlap": 2168,
+          "retained": 3232,
+          "accepted": 649718
+        },
+        {
+          "budget": 100,
+          "overlap": 2139,
+          "retained": 3306,
+          "accepted": 1299616
+        },
+        {
+          "budget": 250,
+          "overlap": 2119,
+          "retained": 3188,
+          "accepted": 3252190
+        },
+        {
+          "budget": 500,
+          "overlap": 2062,
+          "retained": 3181,
+          "accepted": 6503604
+        }
+      ],
+      "degreeAndGeometry": [
+        {
+          "budget": 10,
+          "overlap": 6652,
+          "retained": 13949,
+          "accepted": 3019
+        },
+        {
+          "budget": 50,
+          "overlap": 4624,
+          "retained": 7299,
+          "accepted": 16005
+        },
+        {
+          "budget": 100,
+          "overlap": 4116,
+          "retained": 5528,
+          "accepted": 32767
+        },
+        {
+          "budget": 250,
+          "overlap": 3748,
+          "retained": 4769,
+          "accepted": 83607
+        },
+        {
+          "budget": 500,
+          "overlap": 3616,
+          "retained": 4601,
+          "accepted": 167200
+        },
+        {
+          "budget": 1000,
+          "overlap": 3610,
+          "retained": 4526,
+          "accepted": 335184
+        },
+        {
+          "budget": 2000,
+          "overlap": 3567,
+          "retained": 4591,
+          "accepted": 672424
+        },
+        {
+          "budget": 3000,
+          "overlap": 3545,
+          "retained": 4525,
+          "accepted": 1010222
+        },
+        {
+          "budget": 4000,
+          "overlap": 3466,
+          "retained": 4510,
+          "accepted": 1345223
+        },
+        {
+          "budget": 5000,
+          "overlap": 3571,
+          "retained": 4624,
+          "accepted": 1682593
+        }
+      ]
+    },
+    {
+      "seed": 112595,
+      "degree": [
+        {
+          "budget": 10,
+          "overlap": 2158,
+          "retained": 3204,
+          "accepted": 129909
+        },
+        {
+          "budget": 50,
+          "overlap": 2076,
+          "retained": 3215,
+          "accepted": 650672
+        },
+        {
+          "budget": 100,
+          "overlap": 2093,
+          "retained": 3246,
+          "accepted": 1301041
+        },
+        {
+          "budget": 250,
+          "overlap": 2113,
+          "retained": 3199,
+          "accepted": 3251733
+        },
+        {
+          "budget": 500,
+          "overlap": 2104,
+          "retained": 3256,
+          "accepted": 6503776
+        }
+      ],
+      "degreeAndGeometry": [
+        {
+          "budget": 10,
+          "overlap": 6584,
+          "retained": 13907,
+          "accepted": 3071
+        },
+        {
+          "budget": 50,
+          "overlap": 4611,
+          "retained": 7173,
+          "accepted": 16291
+        },
+        {
+          "budget": 100,
+          "overlap": 4113,
+          "retained": 5496,
+          "accepted": 32921
+        },
+        {
+          "budget": 250,
+          "overlap": 3697,
+          "retained": 4757,
+          "accepted": 83255
+        },
+        {
+          "budget": 500,
+          "overlap": 3633,
+          "retained": 4657,
+          "accepted": 167691
+        },
+        {
+          "budget": 1000,
+          "overlap": 3506,
+          "retained": 4575,
+          "accepted": 335401
+        },
+        {
+          "budget": 2000,
+          "overlap": 3578,
+          "retained": 4629,
+          "accepted": 670484
+        },
+        {
+          "budget": 3000,
+          "overlap": 3520,
+          "retained": 4614,
+          "accepted": 1006213
+        },
+        {
+          "budget": 4000,
+          "overlap": 3563,
+          "retained": 4561,
+          "accepted": 1341559
+        },
+        {
+          "budget": 5000,
+          "overlap": 3521,
+          "retained": 4579,
+          "accepted": 1677960
+        }
+      ]
+    },
+    {
+      "seed": 120514,
+      "degree": [
+        {
+          "budget": 10,
+          "overlap": 2185,
+          "retained": 3280,
+          "accepted": 130068
+        },
+        {
+          "budget": 50,
+          "overlap": 2028,
+          "retained": 3159,
+          "accepted": 649661
+        },
+        {
+          "budget": 100,
+          "overlap": 2069,
+          "retained": 3272,
+          "accepted": 1300435
+        },
+        {
+          "budget": 250,
+          "overlap": 2112,
+          "retained": 3196,
+          "accepted": 3252103
+        },
+        {
+          "budget": 500,
+          "overlap": 1994,
+          "retained": 3216,
+          "accepted": 6504513
+        }
+      ],
+      "degreeAndGeometry": [
+        {
+          "budget": 10,
+          "overlap": 6571,
+          "retained": 13920,
+          "accepted": 3041
+        },
+        {
+          "budget": 50,
+          "overlap": 4690,
+          "retained": 7367,
+          "accepted": 15791
+        },
+        {
+          "budget": 100,
+          "overlap": 4156,
+          "retained": 5630,
+          "accepted": 32667
+        },
+        {
+          "budget": 250,
+          "overlap": 3681,
+          "retained": 4694,
+          "accepted": 83096
+        },
+        {
+          "budget": 500,
+          "overlap": 3577,
+          "retained": 4664,
+          "accepted": 166762
+        },
+        {
+          "budget": 1000,
+          "overlap": 3554,
+          "retained": 4540,
+          "accepted": 334477
+        },
+        {
+          "budget": 2000,
+          "overlap": 3573,
+          "retained": 4603,
+          "accepted": 670329
+        },
+        {
+          "budget": 3000,
+          "overlap": 3549,
+          "retained": 4486,
+          "accepted": 1006766
+        },
+        {
+          "budget": 4000,
+          "overlap": 3613,
+          "retained": 4594,
+          "accepted": 1343288
+        },
+        {
+          "budget": 5000,
+          "overlap": 3564,
+          "retained": 4642,
+          "accepted": 1679404
+        }
+      ]
+    },
+    {
+      "seed": 128433,
+      "degree": [
+        {
+          "budget": 10,
+          "overlap": 2111,
+          "retained": 3275,
+          "accepted": 130047
+        },
+        {
+          "budget": 50,
+          "overlap": 2114,
+          "retained": 3250,
+          "accepted": 649947
+        },
+        {
+          "budget": 100,
+          "overlap": 2062,
+          "retained": 3223,
+          "accepted": 1300682
+        },
+        {
+          "budget": 250,
+          "overlap": 2055,
+          "retained": 3196,
+          "accepted": 3251691
+        },
+        {
+          "budget": 500,
+          "overlap": 2091,
+          "retained": 3198,
+          "accepted": 6502828
+        }
+      ],
+      "degreeAndGeometry": [
+        {
+          "budget": 10,
+          "overlap": 6602,
+          "retained": 13855,
+          "accepted": 3134
+        },
+        {
+          "budget": 50,
+          "overlap": 4683,
+          "retained": 7250,
+          "accepted": 16187
+        },
+        {
+          "budget": 100,
+          "overlap": 4142,
+          "retained": 5536,
+          "accepted": 32811
+        },
+        {
+          "budget": 250,
+          "overlap": 3790,
+          "retained": 4825,
+          "accepted": 83346
+        },
+        {
+          "budget": 500,
+          "overlap": 3605,
+          "retained": 4589,
+          "accepted": 166729
+        },
+        {
+          "budget": 1000,
+          "overlap": 3581,
+          "retained": 4534,
+          "accepted": 335197
+        },
+        {
+          "budget": 2000,
+          "overlap": 3511,
+          "retained": 4464,
+          "accepted": 671195
+        },
+        {
+          "budget": 3000,
+          "overlap": 3515,
+          "retained": 4625,
+          "accepted": 1007760
+        },
+        {
+          "budget": 4000,
+          "overlap": 3506,
+          "retained": 4481,
+          "accepted": 1343873
+        },
+        {
+          "budget": 5000,
+          "overlap": 3531,
+          "retained": 4540,
+          "accepted": 1680406
+        }
+      ]
+    },
+    {
+      "seed": 136352,
+      "degree": [
+        {
+          "budget": 10,
+          "overlap": 2100,
+          "retained": 3187,
+          "accepted": 129512
+        },
+        {
+          "budget": 50,
+          "overlap": 2149,
+          "retained": 3219,
+          "accepted": 650843
+        },
+        {
+          "budget": 100,
+          "overlap": 2152,
+          "retained": 3185,
+          "accepted": 1300214
+        },
+        {
+          "budget": 250,
+          "overlap": 2063,
+          "retained": 3251,
+          "accepted": 3250446
+        },
+        {
+          "budget": 500,
+          "overlap": 2113,
+          "retained": 3302,
+          "accepted": 6505393
+        }
+      ],
+      "degreeAndGeometry": [
+        {
+          "budget": 10,
+          "overlap": 6574,
+          "retained": 13814,
+          "accepted": 3100
+        },
+        {
+          "budget": 50,
+          "overlap": 4690,
+          "retained": 7319,
+          "accepted": 16256
+        },
+        {
+          "budget": 100,
+          "overlap": 4102,
+          "retained": 5509,
+          "accepted": 33202
+        },
+        {
+          "budget": 250,
+          "overlap": 3769,
+          "retained": 4852,
+          "accepted": 83580
+        },
+        {
+          "budget": 500,
+          "overlap": 3655,
+          "retained": 4642,
+          "accepted": 167996
+        },
+        {
+          "budget": 1000,
+          "overlap": 3583,
+          "retained": 4617,
+          "accepted": 336525
+        },
+        {
+          "budget": 2000,
+          "overlap": 3574,
+          "retained": 4558,
+          "accepted": 673106
+        },
+        {
+          "budget": 3000,
+          "overlap": 3490,
+          "retained": 4484,
+          "accepted": 1008880
+        },
+        {
+          "budget": 4000,
+          "overlap": 3566,
+          "retained": 4584,
+          "accepted": 1343133
+        },
+        {
+          "budget": 5000,
+          "overlap": 3556,
+          "retained": 4596,
+          "accepted": 1678843
+        }
+      ]
+    },
+    {
+      "seed": 144271,
+      "degree": [
+        {
+          "budget": 10,
+          "overlap": 2063,
+          "retained": 3196,
+          "accepted": 130165
+        },
+        {
+          "budget": 50,
+          "overlap": 2096,
+          "retained": 3215,
+          "accepted": 650871
+        },
+        {
+          "budget": 100,
+          "overlap": 2110,
+          "retained": 3245,
+          "accepted": 1301291
+        },
+        {
+          "budget": 250,
+          "overlap": 2060,
+          "retained": 3191,
+          "accepted": 3254378
+        },
+        {
+          "budget": 500,
+          "overlap": 2071,
+          "retained": 3198,
+          "accepted": 6507108
+        }
+      ],
+      "degreeAndGeometry": [
+        {
+          "budget": 10,
+          "overlap": 6620,
+          "retained": 13882,
+          "accepted": 3114
+        },
+        {
+          "budget": 50,
+          "overlap": 4650,
+          "retained": 7224,
+          "accepted": 16411
+        },
+        {
+          "budget": 100,
+          "overlap": 4085,
+          "retained": 5508,
+          "accepted": 33225
+        },
+        {
+          "budget": 250,
+          "overlap": 3734,
+          "retained": 4816,
+          "accepted": 83961
+        },
+        {
+          "budget": 500,
+          "overlap": 3639,
+          "retained": 4579,
+          "accepted": 168352
+        },
+        {
+          "budget": 1000,
+          "overlap": 3489,
+          "retained": 4558,
+          "accepted": 336577
+        },
+        {
+          "budget": 2000,
+          "overlap": 3548,
+          "retained": 4586,
+          "accepted": 671189
+        },
+        {
+          "budget": 3000,
+          "overlap": 3570,
+          "retained": 4544,
+          "accepted": 1008045
+        },
+        {
+          "budget": 4000,
+          "overlap": 3474,
+          "retained": 4518,
+          "accepted": 1343708
+        },
+        {
+          "budget": 5000,
+          "overlap": 3666,
+          "retained": 4692,
+          "accepted": 1680457
+        }
+      ]
+    },
+    {
+      "seed": 152190,
+      "degree": [
+        {
+          "budget": 10,
+          "overlap": 2132,
+          "retained": 3247,
+          "accepted": 130026
+        },
+        {
+          "budget": 50,
+          "overlap": 2092,
+          "retained": 3265,
+          "accepted": 650736
+        },
+        {
+          "budget": 100,
+          "overlap": 2080,
+          "retained": 3206,
+          "accepted": 1300958
+        },
+        {
+          "budget": 250,
+          "overlap": 2097,
+          "retained": 3213,
+          "accepted": 3252051
+        },
+        {
+          "budget": 500,
+          "overlap": 2094,
+          "retained": 3233,
+          "accepted": 6503162
+        }
+      ],
+      "degreeAndGeometry": [
+        {
+          "budget": 10,
+          "overlap": 6605,
+          "retained": 13823,
+          "accepted": 3142
+        },
+        {
+          "budget": 50,
+          "overlap": 4704,
+          "retained": 7308,
+          "accepted": 16035
+        },
+        {
+          "budget": 100,
+          "overlap": 4129,
+          "retained": 5590,
+          "accepted": 32731
+        },
+        {
+          "budget": 250,
+          "overlap": 3694,
+          "retained": 4787,
+          "accepted": 83171
+        },
+        {
+          "budget": 500,
+          "overlap": 3652,
+          "retained": 4561,
+          "accepted": 167159
+        },
+        {
+          "budget": 1000,
+          "overlap": 3594,
+          "retained": 4603,
+          "accepted": 334963
+        },
+        {
+          "budget": 2000,
+          "overlap": 3538,
+          "retained": 4526,
+          "accepted": 671005
+        },
+        {
+          "budget": 3000,
+          "overlap": 3573,
+          "retained": 4492,
+          "accepted": 1007254
+        },
+        {
+          "budget": 4000,
+          "overlap": 3532,
+          "retained": 4574,
+          "accepted": 1342155
+        },
+        {
+          "budget": 5000,
+          "overlap": 3594,
+          "retained": 4586,
+          "accepted": 1679049
+        }
+      ]
+    }
+  ]
+}

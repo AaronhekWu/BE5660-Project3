@@ -1,0 +1,147 @@
+{
+ "n": 634,
+ "edges": 18556,
+ "budget": 5000,
+ "chains": [
+  {
+   "seed": 1729,
+   "budget": 5000,
+   "overlap": 3666,
+   "retained": 4561,
+   "accepted": 1680214
+  },
+  {
+   "seed": 9648,
+   "budget": 5000,
+   "overlap": 3537,
+   "retained": 4530,
+   "accepted": 1677640
+  },
+  {
+   "seed": 17567,
+   "budget": 5000,
+   "overlap": 3542,
+   "retained": 4495,
+   "accepted": 1676561
+  },
+  {
+   "seed": 25486,
+   "budget": 5000,
+   "overlap": 3578,
+   "retained": 4575,
+   "accepted": 1679723
+  },
+  {
+   "seed": 33405,
+   "budget": 5000,
+   "overlap": 3516,
+   "retained": 4504,
+   "accepted": 1679030
+  },
+  {
+   "seed": 41324,
+   "budget": 5000,
+   "overlap": 3582,
+   "retained": 4577,
+   "accepted": 1679245
+  },
+  {
+   "seed": 49243,
+   "budget": 5000,
+   "overlap": 3600,
+   "retained": 4608,
+   "accepted": 1680767
+  },
+  {
+   "seed": 57162,
+   "budget": 5000,
+   "overlap": 3514,
+   "retained": 4546,
+   "accepted": 1679882
+  },
+  {
+   "seed": 65081,
+   "budget": 5000,
+   "overlap": 3589,
+   "retained": 4608,
+   "accepted": 1680997
+  },
+  {
+   "seed": 73000,
+   "budget": 5000,
+   "overlap": 3577,
+   "retained": 4561,
+   "accepted": 1676935
+  },
+  {
+   "seed": 80919,
+   "budget": 5000,
+   "overlap": 3570,
+   "retained": 4604,
+   "accepted": 1678337
+  },
+  {
+   "seed": 88838,
+   "budget": 5000,
+   "overlap": 3570,
+   "retained": 4490,
+   "accepted": 1679589
+  },
+  {
+   "seed": 96757,
+   "budget": 5000,
+   "overlap": 3542,
+   "retained": 4550,
+   "accepted": 1682245
+  },
+  {
+   "seed": 104676,
+   "budget": 5000,
+   "overlap": 3571,
+   "retained": 4624,
+   "accepted": 1682593
+  },
+  {
+   "seed": 112595,
+   "budget": 5000,
+   "overlap": 3521,
+   "retained": 4579,
+   "accepted": 1677960
+  },
+  {
+   "seed": 120514,
+   "budget": 5000,
+   "overlap": 3564,
+   "retained": 4642,
+   "accepted": 1679404
+  },
+  {
+   "seed": 128433,
+   "budget": 5000,
+   "overlap": 3531,
+   "retained": 4540,
+   "accepted": 1680406
+  },
+  {
+   "seed": 136352,
+   "budget": 5000,
+   "overlap": 3556,
+   "retained": 4596,
+   "accepted": 1678843
+  },
+  {
+   "seed": 144271,
+   "budget": 5000,
+   "overlap": 3666,
+   "retained": 4692,
+   "accepted": 1680457
+  },
+  {
+   "seed": 152190,
+   "budget": 5000,
+   "overlap": 3594,
+   "retained": 4586,
+   "accepted": 1679049
+  }
+ ]
+}

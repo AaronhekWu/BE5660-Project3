@@ -130,7 +130,9 @@ function observed(g) {
     distanceCutpoints:g.deciles, degreeStrata:models, neighborhoods
   };
 }
-export function swapChain(g, seed, spatial, budgets = spatial ? [10,50,100,250,500] : [10,50]) {
+// With keepEdges, the returned trace also carries the final graph as trace.finalEdges
+// (sorted pair indices i*n+j with i<j); JSON output of the trace is unchanged.
+export function swapChain(g, seed, spatial, budgets = spatial ? [10,50,100,250,500] : [10,50], keepEdges = false) {
   const {n,R,C,edges,bins} = g, m = edges.length;
   const graph = new Uint8Array(C), edgeList = edges.slice();
   let state = seed >>> 0, accepted = 0;
@@ -168,6 +170,9 @@ export function swapChain(g, seed, spatial, budgets = spatial ? [10,50,100,250,5
     if (unique.size!==m || !deg.every((v,i)=>v===g.degrees[1][i]) ||
         (spatial && !newBins.every((v,i)=>v===oldBins[i]))) throw Error('Invariant failed');
     trace.push({budget:step/m,overlap,retained,accepted});
+  }
+  if (keepEdges) {
+    trace.finalEdges = Uint32Array.from(edgeList, e => Math.min(e, transpose(e))).sort();
   }
   return trace;
 }
